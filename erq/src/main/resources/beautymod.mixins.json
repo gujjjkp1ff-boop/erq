@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.beautymod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ItemRendererMixin",
+    "ClientLevelMixin",
+    "FireMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
