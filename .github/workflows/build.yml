@@ -1,6 +1,6 @@
-name: Build with Gradle
+name: Build Mod
 on:
-  workflow_dispatch: erq
+  workflow_dispatch: null
   push:
     branches: [ main ]
 jobs:
