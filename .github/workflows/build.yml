@@ -1,6 +1,6 @@
-name: Build Mod
+name: Build with Gradle
 on:
-  workflow_dispatch:
+  workflow_dispatch: erq
   push:
     branches: [ main ]
 jobs:
@@ -20,4 +20,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: mod-jar
-          path: build/libs/*.jar
+          path: erq/build/libs/*.jar
